@@ -1,0 +1,10 @@
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\bin\Debug\netstandard2.1\AutoModLoader.deps.json
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\bin\Debug\netstandard2.1\AutoModLoader.dll
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\bin\Debug\netstandard2.1\AutoModLoader.pdb
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.csproj.AssemblyReference.cache
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.AssemblyInfoInputs.cache
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.AssemblyInfo.cs
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.csproj.CoreCompileInputs.cache
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.dll
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.pdb
