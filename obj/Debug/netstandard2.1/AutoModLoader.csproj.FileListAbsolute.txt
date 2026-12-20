@@ -8,3 +8,4 @@ C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1
 C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.csproj.CoreCompileInputs.cache
 C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.dll
 C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.pdb
+C:\Users\boofi\OneDrive\Desktop\Puck\Mods\AutoModLoader\obj\Debug\netstandard2.1\AutoModLoader.sourcelink.json

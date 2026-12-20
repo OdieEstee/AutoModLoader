@@ -8,6 +8,7 @@
     <Nullable>disable</Nullable>
     <AssemblyName>AutoModLoader</AssemblyName>
     <RootNamespace>AutoModLoader</RootNamespace>
+    <PuckCompatibilityVersion>1692</PuckCompatibilityVersion>
   </PropertyGroup>
 
   <!-- Game assemblies: used to compile only, never copied next to the mod -->
@@ -41,4 +42,11 @@
       <Private>false</Private>
     </Reference>
   </ItemGroup>
+
+  <!-- The game only treats a mod as compatible when its DLL is in a B<game version> folder (e.g. B1692\).
+       After each build, copy the DLL into B$(PuckCompatibilityVersion)\ next to the build output, ready to
+       install (Plugins\AutoModLoader\B1692\AutoModLoader.dll). Bump PuckCompatibilityVersion on game updates. -->
+  <Target Name="PuckCompatibilityFolder" AfterTargets="Build" Condition="'$(PuckCompatibilityVersion)' != ''">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(OutDir)B$(PuckCompatibilityVersion)" SkipUnchangedFiles="true" />
+  </Target>
 </Project>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoModLoader")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3d8b0ac948184bc89e3e35b502b3dbd76f55ac0")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoModLoader")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoModLoader")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
