@@ -2,7 +2,10 @@
 
 A Puck plugin that hot-reloads the mod you're working on. You list your mod's built DLL in a config file. Whenever that DLL is rebuilt, the loader disables the old version and enables the new one, so you don't have to restart the game.
 
-## Install
+## Releases
+Find the full .dll release at https://github.com/OdieEstee/AutoModLoader/tree/main/bin/Debug/netstandard2.1 
+
+## Manual Install
 
 1. Build this project with `dotnet build`.
 2. Start Puck and enable AutoModLoader. On the first run it creates:
